@@ -98,6 +98,7 @@
   {
     "type": "annotation",
     "named": true,
+    "extra": true,
     "fields": {},
     "children": {
       "multiple": true,
@@ -509,6 +510,7 @@
   {
     "type": "comment_block",
     "named": true,
+    "extra": true,
     "fields": {},
     "children": {
       "multiple": true,
@@ -547,6 +549,7 @@
   {
     "type": "comment_line",
     "named": true,
+    "extra": true,
     "fields": {}
   },
   {

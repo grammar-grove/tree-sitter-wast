@@ -1,0 +1,17 @@
+tree-sitter-wast
+
+This product includes tree-sitter-wasm, from the `wast` directory of
+https://github.com/mkatychev/tree-sitter-wasm (originally
+https://github.com/wasm-lsp/tree-sitter-wasm), by Darin Morrison (silvanshade) and contributors, licensed under the
+Apache License, Version 2.0 with the LLVM exception; see LICENSE-Apache-2.0.
+
+Modifications were made to upstream's files at commit ec42b8446502783edad7f34cbfd0d9051ea672ee:
+
+- grammar.js: extends the wat grammar vendored to grammar/wat.js from
+  https://github.com/grammar-grove/tree-sitter-wat, instead of the sibling directory of the upstream monorepo.
+- tree-sitter.json: split out of the upstream configuration for both grammars; metadata updated.
+- test/: the sample corpus file moved to test/samples/, and corpus-format cases under test/corpus/ added.
+- tree-sitter-wast.wasm, index.js, binding.gyp and src/binding.cc: removed.
+- The files under src/ are regenerated.
+
+The modifications and new tests are licensed under the MIT License; see LICENSE.
